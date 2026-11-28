@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-11-28T17:02:28.131Z",
+  "lastUpdated": "2026-11-28T17:12:16.249Z",
   "signals": {
-    "BONKUSDT:30m": {
-      "sentAt": "2026-11-28T05:02:46.406Z",
-      "symbol": "BONKUSDT",
-      "timeframe": "30m",
-      "direction": "bearish",
-      "score": 14,
-      "entry": 0.0000021499999999999997,
-      "stop": 0.0000022032
-    },
     "USD1USDT:30m": {
       "sentAt": "2026-11-28T12:02:23.476Z",
       "symbol": "USD1USDT",
