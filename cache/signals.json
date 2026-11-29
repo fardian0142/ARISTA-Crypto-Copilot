@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-11-29T10:32:05.992Z",
+  "lastUpdated": "2026-11-29T10:42:05.737Z",
   "signals": {
-    "HAEDALUSDT:15m": {
-      "sentAt": "2026-11-28T22:32:10.070Z",
-      "symbol": "HAEDALUSDT",
-      "timeframe": "15m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.02084,
-      "stop": 0.0202566
-    },
     "USD1USDT:15m": {
       "sentAt": "2026-11-29T00:32:11.576Z",
       "symbol": "USD1USDT",
