@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T12:02:10.715Z",
+  "lastUpdated": "2026-11-29T12:12:23.835Z",
   "signals": {
     "USD1USDT:15m": {
       "sentAt": "2026-11-29T00:32:11.576Z",
@@ -18,6 +18,15 @@
       "score": 14,
       "entry": 0.11615,
       "stop": 0.1127973148740642
+    },
+    "DOTUSDT:30m": {
+      "sentAt": "2026-11-29T12:12:22.332Z",
+      "symbol": "DOTUSDT",
+      "timeframe": "30m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.627,
+      "stop": 0.60858
     }
   }
 }
