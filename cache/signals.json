@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-11-29T14:32:15.263Z",
+  "lastUpdated": "2026-11-29T14:42:11.058Z",
   "signals": {
-    "GTCUSDT:1h": {
-      "sentAt": "2026-11-29T02:32:15.616Z",
-      "symbol": "GTCUSDT",
-      "timeframe": "1h",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.11615,
-      "stop": 0.1127973148740642
-    },
     "DOTUSDT:30m": {
       "sentAt": "2026-11-29T12:12:22.332Z",
       "symbol": "DOTUSDT",
