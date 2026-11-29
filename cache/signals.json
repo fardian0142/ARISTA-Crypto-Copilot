@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T19:22:17.517Z",
+  "lastUpdated": "2026-11-29T19:32:22.844Z",
   "signals": {
     "DOTUSDT:30m": {
       "sentAt": "2026-11-29T12:12:22.332Z",
@@ -9,6 +9,15 @@
       "score": 14,
       "entry": 0.627,
       "stop": 0.60858
+    },
+    "SNDKUSDT:2h": {
+      "sentAt": "2026-11-29T19:32:21.341Z",
+      "symbol": "SNDKUSDT",
+      "timeframe": "2h",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 89.0799258810281,
+      "stop": 85.58329126826393
     }
   }
 }
