@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T02:22:03.963Z",
+  "lastUpdated": "2026-11-29T02:32:17.118Z",
   "signals": {
     "OFCUSDT:15m": {
       "sentAt": "2026-11-28T17:02:26.628Z",
@@ -27,6 +27,15 @@
       "score": 14,
       "entry": 0.99869,
       "stop": 1.018854764561035
+    },
+    "GTCUSDT:1h": {
+      "sentAt": "2026-11-29T02:32:15.616Z",
+      "symbol": "GTCUSDT",
+      "timeframe": "1h",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.11615,
+      "stop": 0.1127973148740642
     }
   }
 }
