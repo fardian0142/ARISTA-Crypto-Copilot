@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-11-29T05:02:14.803Z",
+  "lastUpdated": "2026-11-29T05:12:03.045Z",
   "signals": {
-    "OFCUSDT:15m": {
-      "sentAt": "2026-11-28T17:02:26.628Z",
-      "symbol": "OFCUSDT",
-      "timeframe": "15m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.003518,
-      "stop": 0.003341784386311183
-    },
     "HAEDALUSDT:15m": {
       "sentAt": "2026-11-28T22:32:10.070Z",
       "symbol": "HAEDALUSDT",
