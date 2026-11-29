@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-11-29T12:22:19.232Z",
+  "lastUpdated": "2026-11-29T12:32:20.525Z",
   "signals": {
-    "USD1USDT:15m": {
-      "sentAt": "2026-11-29T00:32:11.576Z",
-      "symbol": "USD1USDT",
-      "timeframe": "15m",
-      "direction": "bearish",
-      "score": 14,
-      "entry": 0.99869,
-      "stop": 1.018854764561035
-    },
     "GTCUSDT:1h": {
       "sentAt": "2026-11-29T02:32:15.616Z",
       "symbol": "GTCUSDT",
