@@ -1,4 +1,14 @@
 {
-  "lastUpdated": "2026-12-01T17:52:44.669Z",
-  "signals": {}
+  "lastUpdated": "2026-12-01T18:02:40.081Z",
+  "signals": {
+    "WBETHUSDT:30m": {
+      "sentAt": "2026-12-01T18:02:38.579Z",
+      "symbol": "WBETHUSDT",
+      "timeframe": "30m",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 1872.9250000000002,
+      "stop": 1917.2698100792613
+    }
+  }
 }
