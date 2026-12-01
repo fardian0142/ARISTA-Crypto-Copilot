@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T22:32:34.498Z",
+  "lastUpdated": "2026-12-01T22:42:54.192Z",
   "signals": {
     "WBETHUSDT:30m": {
       "sentAt": "2026-12-01T18:02:38.579Z",
@@ -9,6 +9,15 @@
       "score": 14,
       "entry": 1872.9250000000002,
       "stop": 1917.2698100792613
+    },
+    "NVDABUSDT:15m": {
+      "sentAt": "2026-12-01T22:42:52.689Z",
+      "symbol": "NVDABUSDT",
+      "timeframe": "15m",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 156.23,
+      "stop": 160.3134
     }
   }
 }
