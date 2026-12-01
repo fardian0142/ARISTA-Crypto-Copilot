@@ -1,14 +1,4 @@
 {
-  "lastUpdated": "2026-12-01T14:12:43.809Z",
-  "signals": {
-    "PIUSDT:15m": {
-      "sentAt": "2026-12-01T02:22:31.818Z",
-      "symbol": "PIUSDT",
-      "timeframe": "15m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.04866,
-      "stop": 0.04750717951165629
-    }
-  }
+  "lastUpdated": "2026-12-01T14:22:40.493Z",
+  "signals": {}
 }
