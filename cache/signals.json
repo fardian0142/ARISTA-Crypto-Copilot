@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T11:22:45.072Z",
+  "lastUpdated": "2026-12-02T11:32:41.607Z",
   "signals": {
     "ZAMAUSDT:15m": {
       "sentAt": "2026-12-02T01:42:33.595Z",
@@ -54,6 +54,24 @@
       "score": 14,
       "entry": 0.03634108879316299,
       "stop": 0.0374748
+    },
+    "TRIAUSDT:15m": {
+      "sentAt": "2026-12-02T11:32:38.380Z",
+      "symbol": "TRIAUSDT",
+      "timeframe": "15m",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 0.0022034326281843695,
+      "stop": 0.00226032
+    },
+    "PYTHUSDT:15m": {
+      "sentAt": "2026-12-02T11:32:40.105Z",
+      "symbol": "PYTHUSDT",
+      "timeframe": "15m",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 0.04938310057022742,
+      "stop": 0.05059265529883431
     }
   }
 }
