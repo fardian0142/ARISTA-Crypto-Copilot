@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-02T21:52:36.285Z",
+  "lastUpdated": "2026-12-02T22:02:39.593Z",
   "signals": {
-    "PENDLEUSDT:30m": {
-      "sentAt": "2026-12-02T10:02:27.381Z",
-      "symbol": "PENDLEUSDT",
-      "timeframe": "30m",
-      "direction": "bearish",
-      "score": 14,
-      "entry": 1.1895196526091207,
-      "stop": 1.2209400000000001
-    },
     "WETUSDT:1h": {
       "sentAt": "2026-12-02T11:22:43.570Z",
       "symbol": "WETUSDT",
