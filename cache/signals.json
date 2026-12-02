@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T11:12:32.853Z",
+  "lastUpdated": "2026-12-02T11:22:45.072Z",
   "signals": {
     "ZAMAUSDT:15m": {
       "sentAt": "2026-12-02T01:42:33.595Z",
@@ -45,6 +45,15 @@
       "score": 14,
       "entry": 1.1895196526091207,
       "stop": 1.2209400000000001
+    },
+    "WETUSDT:1h": {
+      "sentAt": "2026-12-02T11:22:43.570Z",
+      "symbol": "WETUSDT",
+      "timeframe": "1h",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 0.03634108879316299,
+      "stop": 0.0374748
     }
   }
 }
