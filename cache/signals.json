@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T03:52:38.140Z",
+  "lastUpdated": "2026-12-02T04:02:27.738Z",
   "signals": {
     "WBETHUSDT:30m": {
       "sentAt": "2026-12-01T18:02:38.579Z",
@@ -27,6 +27,15 @@
       "score": 14,
       "entry": 0.054335929044356975,
       "stop": 0.055671599999999995
+    },
+    "SPXUSDT:2h": {
+      "sentAt": "2026-12-02T04:02:26.235Z",
+      "symbol": "SPXUSDT",
+      "timeframe": "2h",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.2781,
+      "stop": 0.26403597212808005
     }
   }
 }
