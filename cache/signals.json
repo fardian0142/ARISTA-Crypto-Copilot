@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T12:42:37.461Z",
+  "lastUpdated": "2026-12-02T12:52:31.807Z",
   "signals": {
     "ZAMAUSDT:15m": {
       "sentAt": "2026-12-02T01:42:33.595Z",
@@ -72,6 +72,15 @@
       "score": 14,
       "entry": 0.04938310057022742,
       "stop": 0.05059265529883431
+    },
+    "STXUSDT:15m": {
+      "sentAt": "2026-12-02T12:52:30.304Z",
+      "symbol": "STXUSDT",
+      "timeframe": "15m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.26644999999999996,
+      "stop": 0.2597
     }
   }
 }
