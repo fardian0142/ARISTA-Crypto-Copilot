@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-02T15:52:49.101Z",
+  "lastUpdated": "2026-12-02T16:02:45.987Z",
   "signals": {
-    "SPXUSDT:2h": {
-      "sentAt": "2026-12-02T04:02:26.235Z",
-      "symbol": "SPXUSDT",
-      "timeframe": "2h",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.2781,
-      "stop": 0.26403597212808005
-    },
     "SOXSBUSDT:30m": {
       "sentAt": "2026-12-02T09:02:40.352Z",
       "symbol": "SOXSBUSDT",
