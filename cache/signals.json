@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-02T10:42:38.538Z",
+  "lastUpdated": "2026-12-02T10:52:42.382Z",
   "signals": {
-    "NVDABUSDT:15m": {
-      "sentAt": "2026-12-01T22:42:52.689Z",
-      "symbol": "NVDABUSDT",
-      "timeframe": "15m",
-      "direction": "bearish",
-      "score": 14,
-      "entry": 156.23,
-      "stop": 160.3134
-    },
     "ZAMAUSDT:15m": {
       "sentAt": "2026-12-02T01:42:33.595Z",
       "symbol": "ZAMAUSDT",
