@@ -1,24 +1,6 @@
 {
-  "lastUpdated": "2026-12-02T23:22:45.940Z",
+  "lastUpdated": "2026-12-02T23:32:48.327Z",
   "signals": {
-    "TRIAUSDT:15m": {
-      "sentAt": "2026-12-02T11:32:38.380Z",
-      "symbol": "TRIAUSDT",
-      "timeframe": "15m",
-      "direction": "bearish",
-      "score": 14,
-      "entry": 0.0022034326281843695,
-      "stop": 0.00226032
-    },
-    "PYTHUSDT:15m": {
-      "sentAt": "2026-12-02T11:32:40.105Z",
-      "symbol": "PYTHUSDT",
-      "timeframe": "15m",
-      "direction": "bearish",
-      "score": 14,
-      "entry": 0.04938310057022742,
-      "stop": 0.05059265529883431
-    },
     "STXUSDT:15m": {
       "sentAt": "2026-12-02T12:52:30.304Z",
       "symbol": "STXUSDT",
