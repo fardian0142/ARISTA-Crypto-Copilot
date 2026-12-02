@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T08:52:26.117Z",
+  "lastUpdated": "2026-12-02T09:02:43.606Z",
   "signals": {
     "NVDABUSDT:15m": {
       "sentAt": "2026-12-01T22:42:52.689Z",
@@ -27,6 +27,24 @@
       "score": 14,
       "entry": 0.2781,
       "stop": 0.26403597212808005
+    },
+    "SOXSBUSDT:30m": {
+      "sentAt": "2026-12-02T09:02:40.352Z",
+      "symbol": "SOXSBUSDT",
+      "timeframe": "30m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 45.58,
+      "stop": 43.43825757567827
+    },
+    "TRUSTUSDT:15m": {
+      "sentAt": "2026-12-02T09:02:42.104Z",
+      "symbol": "TRUSTUSDT",
+      "timeframe": "15m",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 0.05535,
+      "stop": 0.05666284763472975
     }
   }
 }
