@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T09:52:33.565Z",
+  "lastUpdated": "2026-12-02T10:02:28.883Z",
   "signals": {
     "NVDABUSDT:15m": {
       "sentAt": "2026-12-01T22:42:52.689Z",
@@ -45,6 +45,15 @@
       "score": 14,
       "entry": 0.05535,
       "stop": 0.05666284763472975
+    },
+    "PENDLEUSDT:30m": {
+      "sentAt": "2026-12-02T10:02:27.381Z",
+      "symbol": "PENDLEUSDT",
+      "timeframe": "30m",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 1.1895196526091207,
+      "stop": 1.2209400000000001
     }
   }
 }
