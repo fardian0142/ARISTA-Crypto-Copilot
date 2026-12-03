@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T06:32:54.404Z",
+  "lastUpdated": "2026-12-03T06:42:52.363Z",
   "signals": {
     "BRETTUSDT:1h": {
       "sentAt": "2026-12-03T05:22:49.736Z",
@@ -9,6 +9,24 @@
       "score": 14,
       "entry": 0.0032515,
       "stop": 0.003343144093366668
+    },
+    "AGPUBUSDT:15m": {
+      "sentAt": "2026-12-03T06:42:50.861Z",
+      "symbol": "AGPUBUSDT",
+      "timeframe": "15m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 7.154999999999999,
+      "stop": 6.997199999999999
+    },
+    "AGPUBUSDT:30m": {
+      "sentAt": "2026-12-03T06:42:50.861Z",
+      "symbol": "AGPUBUSDT",
+      "timeframe": "30m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 7.140000000000001,
+      "stop": 6.9678
     }
   }
 }
