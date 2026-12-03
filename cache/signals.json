@@ -1,4 +1,14 @@
 {
-  "lastUpdated": "2026-12-03T22:53:06.559Z",
-  "signals": {}
+  "lastUpdated": "2026-12-03T23:03:12.098Z",
+  "signals": {
+    "WETUSDT:1h": {
+      "sentAt": "2026-12-03T23:03:10.595Z",
+      "symbol": "WETUSDT",
+      "timeframe": "1h",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 0.03611,
+      "stop": 0.03800092707285948
+    }
+  }
 }

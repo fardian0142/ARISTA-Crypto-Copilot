@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-03T22:53:06.564Z",
+  "lastUpdated": "2026-12-03T23:03:12.099Z",
   "allTime": {
     "total": 121,
     "tp1Hit": 121,
     "tp2Hit": 130,
     "tp3Hit": 117,
     "stopped": 92,
-    "active": 0,
-    "tp1Rate": 100,
-    "tp2Rate": 107.4,
-    "tp3Rate": 96.7,
-    "stopRate": 76
+    "active": 1,
+    "tp1Rate": 100.8,
+    "tp2Rate": 108.3,
+    "tp3Rate": 97.5,
+    "stopRate": 76.7
   },
   "byTimeframe": {
     "15m": {
@@ -37,8 +37,8 @@
       "tp2Hit": 23,
       "tp3Hit": 22,
       "stopped": 15,
-      "tp1Rate": 100,
-      "active": 0
+      "tp1Rate": 104.5,
+      "active": 1
     },
     "2h": {
       "total": 11,
@@ -66,8 +66,8 @@
       "tp2Hit": 53,
       "tp3Hit": 50,
       "stopped": 36,
-      "tp1Rate": 100,
-      "active": 0
+      "tp1Rate": 101.9,
+      "active": 1
     }
   },
   "recentSignals": [
@@ -87,7 +87,7 @@
       "sentAt": "2026-11-10T05:32:56.625Z",
       "status": "tp2_hit",
       "activated": true,
-      "statusUpdatedAt": "2026-12-03T22:50:43.706Z",
+      "statusUpdatedAt": "2026-12-03T23:00:44.230Z",
       "maxR": 22.08,
       "tp1Reached": true,
       "tp2Reached": true,
@@ -113,7 +113,7 @@
       "sentAt": "2026-11-11T12:32:52.810Z",
       "status": "tp1_hit",
       "activated": true,
-      "statusUpdatedAt": "2026-12-03T22:50:43.706Z",
+      "statusUpdatedAt": "2026-12-03T23:00:44.230Z",
       "maxR": 5.21,
       "tp1Reached": true,
       "tp2Reached": false,
@@ -139,7 +139,7 @@
       "sentAt": "2026-11-13T15:03:09.914Z",
       "status": "pending",
       "activated": false,
-      "statusUpdatedAt": "2026-12-03T22:50:43.706Z",
+      "statusUpdatedAt": "2026-12-03T23:00:44.230Z",
       "maxR": 0,
       "tp1Reached": false,
       "tp2Reached": false,
@@ -165,7 +165,7 @@
       "sentAt": "2026-11-28T12:02:23.476Z",
       "status": "active",
       "activated": true,
-      "statusUpdatedAt": "2026-12-03T22:50:43.706Z",
+      "statusUpdatedAt": "2026-12-03T23:00:44.230Z",
       "maxR": 0,
       "tp1Reached": false,
       "tp2Reached": false,
@@ -191,7 +191,7 @@
       "sentAt": "2026-11-29T00:32:11.576Z",
       "status": "pending",
       "activated": true,
-      "statusUpdatedAt": "2026-12-03T22:50:43.706Z",
+      "statusUpdatedAt": "2026-12-03T23:00:44.230Z",
       "maxR": 0,
       "tp1Reached": false,
       "tp2Reached": false,
@@ -217,7 +217,7 @@
       "sentAt": "2026-12-02T01:42:33.595Z",
       "status": "tp1_hit",
       "activated": true,
-      "statusUpdatedAt": "2026-12-03T22:50:43.706Z",
+      "statusUpdatedAt": "2026-12-03T23:00:44.230Z",
       "maxR": 5.87,
       "tp1Reached": true,
       "tp2Reached": false,
@@ -243,13 +243,39 @@
       "sentAt": "2026-12-03T05:22:49.736Z",
       "status": "tp2_hit",
       "activated": true,
-      "statusUpdatedAt": "2026-12-03T22:50:43.706Z",
+      "statusUpdatedAt": "2026-12-03T23:00:44.230Z",
       "maxR": 2.09,
       "tp1Reached": true,
       "tp2Reached": true,
       "tp3Reached": false,
       "_tp1Notified": true,
       "_tp2Notified": true,
+      "_tp3Notified": false,
+      "_stoppedNotified": false
+    },
+    {
+      "symbol": "WETUSDT",
+      "timeframe": "1h",
+      "direction": "bearish",
+      "entry": 0.03611,
+      "stop": 0.03800092707285948,
+      "tp1": 0.034142238,
+      "tp2": 0.03388982133333333,
+      "tp3": 0.032937238,
+      "rr1": 1.0406334692878125,
+      "rr2": 1.174121783189292,
+      "rr3": 1.6778870245916597,
+      "score": 14,
+      "sentAt": "2026-12-03T23:03:10.595Z",
+      "status": "active",
+      "activated": true,
+      "statusUpdatedAt": "2026-12-03T23:03:10.595Z",
+      "maxR": 0,
+      "tp1Reached": false,
+      "tp2Reached": false,
+      "tp3Reached": false,
+      "_tp1Notified": false,
+      "_tp2Notified": false,
       "_tp3Notified": false,
       "_stoppedNotified": false
     }
@@ -1122,6 +1148,13 @@
       "direction": "bullish",
       "status": "pending",
       "sentAt": "2026-12-03T06:42:50.861Z"
+    },
+    "WETUSDT:1h:2026-12-03T23:03:10.595Z": {
+      "symbol": "WETUSDT",
+      "timeframe": "1h",
+      "direction": "bearish",
+      "status": "active",
+      "sentAt": "2026-12-03T23:03:10.595Z"
     }
   }
 }
