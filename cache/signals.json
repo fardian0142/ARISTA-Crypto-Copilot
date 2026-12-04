@@ -1,14 +1,4 @@
 {
-  "lastUpdated": "2026-12-04T22:02:48.408Z",
-  "signals": {
-    "INJUSDT:15m": {
-      "sentAt": "2026-12-04T10:02:54.151Z",
-      "symbol": "INJUSDT",
-      "timeframe": "15m",
-      "direction": "bearish",
-      "score": 14,
-      "entry": 6.130226823130822,
-      "stop": 6.33216
-    }
-  }
+  "lastUpdated": "2026-12-04T22:13:00.174Z",
+  "signals": {}
 }
