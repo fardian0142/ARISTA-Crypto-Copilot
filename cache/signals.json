@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T17:42:55.708Z",
+  "lastUpdated": "2026-12-05T17:52:55.342Z",
   "signals": {
     "CTUSDT:15m": {
       "sentAt": "2026-12-05T05:53:12.510Z",
@@ -18,6 +18,15 @@
       "score": 14,
       "entry": 0.021714999999999998,
       "stop": 0.020545576
+    },
+    "TQQQBUSDT:30m": {
+      "sentAt": "2026-12-05T17:52:53.839Z",
+      "symbol": "TQQQBUSDT",
+      "timeframe": "30m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 48.62,
+      "stop": 47.2556
     }
   }
 }
