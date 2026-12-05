@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-05T22:12:45.584Z",
+  "lastUpdated": "2026-12-05T22:23:01.833Z",
   "signals": {
-    "SENTUSDT:30m": {
-      "sentAt": "2026-12-05T10:22:58.208Z",
-      "symbol": "SENTUSDT",
-      "timeframe": "30m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.021714999999999998,
-      "stop": 0.020545576
-    },
     "TQQQBUSDT:30m": {
       "sentAt": "2026-12-05T17:52:53.839Z",
       "symbol": "TQQQBUSDT",
