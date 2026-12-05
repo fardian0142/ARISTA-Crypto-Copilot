@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-05T17:52:55.342Z",
+  "lastUpdated": "2026-12-05T18:02:49.001Z",
   "signals": {
-    "CTUSDT:15m": {
-      "sentAt": "2026-12-05T05:53:12.510Z",
-      "symbol": "CTUSDT",
-      "timeframe": "15m",
-      "direction": "bearish",
-      "score": 14,
-      "entry": 0.12843832829088955,
-      "stop": 0.13506581199999998
-    },
     "SENTUSDT:30m": {
       "sentAt": "2026-12-05T10:22:58.208Z",
       "symbol": "SENTUSDT",
