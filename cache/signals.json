@@ -1,14 +1,4 @@
 {
-  "lastUpdated": "2026-12-06T22:02:22.230Z",
-  "signals": {
-    "MSTRBUSDT:30m": {
-      "sentAt": "2026-12-06T10:02:33.290Z",
-      "symbol": "MSTRBUSDT",
-      "timeframe": "30m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 59.375,
-      "stop": 57.34513329568579
-    }
-  }
+  "lastUpdated": "2026-12-06T22:12:16.578Z",
+  "signals": {}
 }
