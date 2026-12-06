@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T09:52:30.110Z",
+  "lastUpdated": "2026-12-06T10:02:34.792Z",
   "signals": {
     "BEAMXUSDT:30m": {
       "sentAt": "2026-12-06T05:52:33.070Z",
@@ -18,6 +18,15 @@
       "score": 14,
       "entry": 0.7204999999999999,
       "stop": 0.74766
+    },
+    "MSTRBUSDT:30m": {
+      "sentAt": "2026-12-06T10:02:33.290Z",
+      "symbol": "MSTRBUSDT",
+      "timeframe": "30m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 59.375,
+      "stop": 57.34513329568579
     }
   }
 }
