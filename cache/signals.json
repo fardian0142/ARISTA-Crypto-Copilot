@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-06T18:02:26.779Z",
+  "lastUpdated": "2026-12-06T18:12:27.143Z",
   "signals": {
-    "TRUMPUSDT:15m": {
-      "sentAt": "2026-12-06T06:02:37.415Z",
-      "symbol": "TRUMPUSDT",
-      "timeframe": "15m",
-      "direction": "bearish",
-      "score": 14,
-      "entry": 0.7204999999999999,
-      "stop": 0.74766
-    },
     "MSTRBUSDT:30m": {
       "sentAt": "2026-12-06T10:02:33.290Z",
       "symbol": "MSTRBUSDT",
