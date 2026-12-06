@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T05:42:31.233Z",
+  "lastUpdated": "2026-12-06T05:52:34.572Z",
   "signals": {
     "TQQQBUSDT:30m": {
       "sentAt": "2026-12-05T17:52:53.839Z",
@@ -9,6 +9,15 @@
       "score": 14,
       "entry": 48.62,
       "stop": 47.2556
+    },
+    "BEAMXUSDT:30m": {
+      "sentAt": "2026-12-06T05:52:33.070Z",
+      "symbol": "BEAMXUSDT",
+      "timeframe": "30m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.0031125874416967855,
+      "stop": 0.0030032645855593886
     }
   }
 }
