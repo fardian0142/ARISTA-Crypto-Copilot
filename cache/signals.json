@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-06T17:52:24.058Z",
+  "lastUpdated": "2026-12-06T18:02:26.779Z",
   "signals": {
-    "BEAMXUSDT:30m": {
-      "sentAt": "2026-12-06T05:52:33.070Z",
-      "symbol": "BEAMXUSDT",
-      "timeframe": "30m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.0031125874416967855,
-      "stop": 0.0030032645855593886
-    },
     "TRUMPUSDT:15m": {
       "sentAt": "2026-12-06T06:02:37.415Z",
       "symbol": "TRUMPUSDT",
