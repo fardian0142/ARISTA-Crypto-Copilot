@@ -1,4 +1,14 @@
 {
-  "lastUpdated": "2026-12-07T03:22:35.678Z",
-  "signals": {}
+  "lastUpdated": "2026-12-07T03:32:38.929Z",
+  "signals": {
+    "MMTUSDT:30m": {
+      "sentAt": "2026-12-07T03:32:37.427Z",
+      "symbol": "MMTUSDT",
+      "timeframe": "30m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.1015,
+      "stop": 0.09819228736974535
+    }
+  }
 }
