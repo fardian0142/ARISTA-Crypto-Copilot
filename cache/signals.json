@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T07:02:39.289Z",
+  "lastUpdated": "2026-12-07T07:12:39.989Z",
   "signals": {
     "MMTUSDT:30m": {
       "sentAt": "2026-12-07T03:32:37.427Z",
@@ -9,6 +9,15 @@
       "score": 14,
       "entry": 0.1015,
       "stop": 0.09819228736974535
+    },
+    "KATUSDT:1h": {
+      "sentAt": "2026-12-07T07:12:38.487Z",
+      "symbol": "KATUSDT",
+      "timeframe": "1h",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.002175,
+      "stop": 0.002107
     }
   }
 }
