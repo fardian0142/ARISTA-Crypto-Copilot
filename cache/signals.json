@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T13:02:35.083Z",
+  "lastUpdated": "2026-12-08T13:12:44.634Z",
   "signals": {
-    "HBARUSDT:30m": {
-      "sentAt": "2026-12-08T01:02:51.388Z",
-      "symbol": "HBARUSDT",
-      "timeframe": "30m",
-      "direction": "bearish",
-      "score": 14,
-      "entry": 0.04903,
-      "stop": 0.050439000000000005
-    },
     "MMTUSDT:1h": {
       "sentAt": "2026-12-08T03:22:50.461Z",
       "symbol": "MMTUSDT",
@@ -27,6 +18,15 @@
       "score": 14,
       "entry": 0.12754379945430364,
       "stop": 0.12158903137786709
+    },
+    "BILLUSDT:1h": {
+      "sentAt": "2026-12-08T13:12:43.133Z",
+      "symbol": "BILLUSDT",
+      "timeframe": "1h",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.0039485,
+      "stop": 0.0037355259083206634
     }
   }
 }
