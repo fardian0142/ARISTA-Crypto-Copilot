@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T21:02:44.488Z",
+  "lastUpdated": "2026-12-08T21:12:41.411Z",
   "signals": {
-    "ETHWUSDT:1h": {
-      "sentAt": "2026-12-08T09:12:36.724Z",
-      "symbol": "ETHWUSDT",
-      "timeframe": "1h",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.12754379945430364,
-      "stop": 0.12158903137786709
-    },
     "BILLUSDT:1h": {
       "sentAt": "2026-12-08T13:12:43.133Z",
       "symbol": "BILLUSDT",
