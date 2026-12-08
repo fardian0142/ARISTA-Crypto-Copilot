@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T03:12:46.228Z",
+  "lastUpdated": "2026-12-08T03:22:51.963Z",
   "signals": {
     "BILLUSDT:1h": {
       "sentAt": "2026-12-07T22:22:42.944Z",
@@ -18,6 +18,15 @@
       "score": 14,
       "entry": 0.04903,
       "stop": 0.050439000000000005
+    },
+    "MMTUSDT:1h": {
+      "sentAt": "2026-12-08T03:22:50.461Z",
+      "symbol": "MMTUSDT",
+      "timeframe": "1h",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.1038,
+      "stop": 0.09830616557469778
     }
   }
 }
