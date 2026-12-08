@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T15:22:35.066Z",
+  "lastUpdated": "2026-12-08T15:32:32.001Z",
   "signals": {
-    "MMTUSDT:1h": {
-      "sentAt": "2026-12-08T03:22:50.461Z",
-      "symbol": "MMTUSDT",
-      "timeframe": "1h",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.1038,
-      "stop": 0.09830616557469778
-    },
     "ETHWUSDT:1h": {
       "sentAt": "2026-12-08T09:12:36.724Z",
       "symbol": "ETHWUSDT",
