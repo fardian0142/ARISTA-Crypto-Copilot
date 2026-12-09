@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-09T11:22:28.310Z",
+  "lastUpdated": "2026-12-09T11:32:35.288Z",
   "signals": {
-    "BEATUSDT:1h": {
-      "sentAt": "2026-12-08T23:22:29.181Z",
-      "symbol": "BEATUSDT",
-      "timeframe": "1h",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.043133748983939534,
-      "stop": 0.040943576654025246
-    },
     "SOLUSDT:15m": {
       "sentAt": "2026-12-09T00:52:34.657Z",
       "symbol": "SOLUSDT",
