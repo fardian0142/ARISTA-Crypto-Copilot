@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-09T01:12:37.825Z",
+  "lastUpdated": "2026-12-09T01:22:33.663Z",
   "signals": {
-    "BILLUSDT:1h": {
-      "sentAt": "2026-12-08T13:12:43.133Z",
-      "symbol": "BILLUSDT",
-      "timeframe": "1h",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.0039485,
-      "stop": 0.0037355259083206634
-    },
     "POLUSDT:1h": {
       "sentAt": "2026-12-08T19:42:29.478Z",
       "symbol": "POLUSDT",
