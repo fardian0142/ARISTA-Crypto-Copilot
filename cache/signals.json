@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-09T07:32:33.383Z",
+  "lastUpdated": "2026-12-09T07:42:29.906Z",
   "signals": {
-    "POLUSDT:1h": {
-      "sentAt": "2026-12-08T19:42:29.478Z",
-      "symbol": "POLUSDT",
-      "timeframe": "1h",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.060855,
-      "stop": 0.0594272
-    },
     "BEATUSDT:1h": {
       "sentAt": "2026-12-08T23:22:29.181Z",
       "symbol": "BEATUSDT",
