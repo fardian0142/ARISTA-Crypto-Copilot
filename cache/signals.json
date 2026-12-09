@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T02:42:27.929Z",
+  "lastUpdated": "2026-12-09T02:52:34.987Z",
   "signals": {
     "POLUSDT:1h": {
       "sentAt": "2026-12-08T19:42:29.478Z",
@@ -36,6 +36,15 @@
       "score": 14,
       "entry": 0.10792644623149848,
       "stop": 0.1106496
+    },
+    "AEONUSDT:30m": {
+      "sentAt": "2026-12-09T02:52:33.484Z",
+      "symbol": "AEONUSDT",
+      "timeframe": "30m",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 0.011996168489338762,
+      "stop": 0.01254970491197209
     }
   }
 }
