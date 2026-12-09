@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T17:52:43.775Z",
+  "lastUpdated": "2026-12-09T18:02:49.063Z",
   "signals": {
     "IRYSUSDT:30m": {
       "sentAt": "2026-12-09T12:02:45.824Z",
@@ -9,6 +9,15 @@
       "score": 14,
       "entry": 0.012206042404386401,
       "stop": 0.0125256
+    },
+    "KAITOUSDT:15m": {
+      "sentAt": "2026-12-09T18:02:47.561Z",
+      "symbol": "KAITOUSDT",
+      "timeframe": "15m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.11438056079818078,
+      "stop": 0.110642
     }
   }
 }
