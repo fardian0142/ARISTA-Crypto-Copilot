@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T11:52:28.991Z",
+  "lastUpdated": "2026-12-09T12:02:47.330Z",
   "signals": {
     "SOLUSDT:15m": {
       "sentAt": "2026-12-09T00:52:34.657Z",
@@ -27,6 +27,15 @@
       "score": 14,
       "entry": 0.011996168489338762,
       "stop": 0.01254970491197209
+    },
+    "IRYSUSDT:30m": {
+      "sentAt": "2026-12-09T12:02:45.824Z",
+      "symbol": "IRYSUSDT",
+      "timeframe": "30m",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 0.012206042404386401,
+      "stop": 0.0125256
     }
   }
 }
