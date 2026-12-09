@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T00:52:36.159Z",
+  "lastUpdated": "2026-12-09T01:02:40.926Z",
   "signals": {
     "BILLUSDT:1h": {
       "sentAt": "2026-12-08T13:12:43.133Z",
@@ -36,6 +36,15 @@
       "score": 14,
       "entry": 60.10599403581525,
       "stop": 58.506
+    },
+    "PONSUSDT:15m": {
+      "sentAt": "2026-12-09T01:02:39.423Z",
+      "symbol": "PONSUSDT",
+      "timeframe": "15m",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 0.10792644623149848,
+      "stop": 0.1106496
     }
   }
 }
