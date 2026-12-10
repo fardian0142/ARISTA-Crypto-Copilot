@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T13:43:22.620Z",
+  "lastUpdated": "2026-12-10T13:52:42.383Z",
   "signals": {
     "MEWUSDT:1h": {
       "sentAt": "2026-12-10T03:32:57.176Z",
@@ -27,6 +27,24 @@
       "score": 14,
       "entry": 0.0010698786089233534,
       "stop": 0.00102998
+    },
+    "XLMUSDT:1h": {
+      "sentAt": "2026-12-10T13:52:39.128Z",
+      "symbol": "XLMUSDT",
+      "timeframe": "1h",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 0.11971080285359922,
+      "stop": 0.12341587103863255
+    },
+    "BLENDUSDT:15m": {
+      "sentAt": "2026-12-10T13:52:40.881Z",
+      "symbol": "BLENDUSDT",
+      "timeframe": "15m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.03746,
+      "stop": 0.036328599999999996
     }
   }
 }
