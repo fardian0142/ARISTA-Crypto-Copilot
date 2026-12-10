@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-10T05:52:51.764Z",
+  "lastUpdated": "2026-12-10T06:02:48.113Z",
   "signals": {
-    "KAITOUSDT:15m": {
-      "sentAt": "2026-12-09T18:02:47.561Z",
-      "symbol": "KAITOUSDT",
-      "timeframe": "15m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.11438056079818078,
-      "stop": 0.110642
-    },
     "MEWUSDT:1h": {
       "sentAt": "2026-12-10T03:32:57.176Z",
       "symbol": "MEWUSDT",
