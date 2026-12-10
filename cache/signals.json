@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-10T23:12:32.901Z",
+  "lastUpdated": "2026-12-10T23:22:38.284Z",
   "signals": {
-    "DOODUSDT:30m": {
-      "sentAt": "2026-12-10T11:12:48.408Z",
-      "symbol": "DOODUSDT",
-      "timeframe": "30m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.0010698786089233534,
-      "stop": 0.00102998
-    },
     "XLMUSDT:1h": {
       "sentAt": "2026-12-10T13:52:39.128Z",
       "symbol": "XLMUSDT",
