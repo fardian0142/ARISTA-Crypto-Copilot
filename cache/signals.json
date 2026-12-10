@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T10:32:55.876Z",
+  "lastUpdated": "2026-12-10T10:42:41.668Z",
   "signals": {
     "MEWUSDT:1h": {
       "sentAt": "2026-12-10T03:32:57.176Z",
@@ -9,6 +9,15 @@
       "score": 14,
       "entry": 0.00026028809891139834,
       "stop": 0.00025008977702709425
+    },
+    "XLMUSDT:2h": {
+      "sentAt": "2026-12-10T10:42:40.167Z",
+      "symbol": "XLMUSDT",
+      "timeframe": "2h",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 0.12168862420457552,
+      "stop": 0.12705850409075442
     }
   }
 }
