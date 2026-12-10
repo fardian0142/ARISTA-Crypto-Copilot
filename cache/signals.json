@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-10T15:32:44.304Z",
+  "lastUpdated": "2026-12-10T15:42:49.040Z",
   "signals": {
-    "MEWUSDT:1h": {
-      "sentAt": "2026-12-10T03:32:57.176Z",
-      "symbol": "MEWUSDT",
-      "timeframe": "1h",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.00026028809891139834,
-      "stop": 0.00025008977702709425
-    },
     "XLMUSDT:2h": {
       "sentAt": "2026-12-10T10:42:40.167Z",
       "symbol": "XLMUSDT",
