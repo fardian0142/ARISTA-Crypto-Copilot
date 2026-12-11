@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T09:32:43.436Z",
+  "lastUpdated": "2026-12-11T09:42:36.748Z",
   "signals": {
     "CROUSDT:1h": {
       "sentAt": "2026-12-11T09:12:43.539Z",
@@ -45,6 +45,15 @@
       "score": 14,
       "entry": 0.00304,
       "stop": 0.0029498
+    },
+    "DRAMBUSDT:15m": {
+      "sentAt": "2026-12-11T09:42:35.245Z",
+      "symbol": "DRAMBUSDT",
+      "timeframe": "15m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 38.901566481639605,
+      "stop": 38.10187722971818
     }
   }
 }
