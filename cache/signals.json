@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T14:02:43.417Z",
+  "lastUpdated": "2026-12-11T14:12:42.191Z",
   "signals": {
     "CROUSDT:1h": {
       "sentAt": "2026-12-11T09:12:43.539Z",
@@ -117,6 +117,15 @@
       "score": 14,
       "entry": 0.025379633969280696,
       "stop": 0.0263262
+    },
+    "AVAXUSDT:1h": {
+      "sentAt": "2026-12-11T14:12:40.688Z",
+      "symbol": "AVAXUSDT",
+      "timeframe": "1h",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 5.558,
+      "stop": 5.7783
     }
   }
 }
