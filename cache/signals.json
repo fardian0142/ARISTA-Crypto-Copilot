@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T11:32:47.519Z",
+  "lastUpdated": "2026-12-11T11:42:44.268Z",
   "signals": {
     "CROUSDT:1h": {
       "sentAt": "2026-12-11T09:12:43.539Z",
@@ -72,6 +72,15 @@
       "score": 14,
       "entry": 0.0065345,
       "stop": 0.006202073673060748
+    },
+    "TSLABUSDT:1h": {
+      "sentAt": "2026-12-11T11:42:42.766Z",
+      "symbol": "TSLABUSDT",
+      "timeframe": "1h",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 345.325,
+      "stop": 336.7476
     }
   }
 }
