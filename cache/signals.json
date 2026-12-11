@@ -1,14 +1,4 @@
 {
-  "lastUpdated": "2026-12-11T04:52:44.946Z",
-  "signals": {
-    "XAUTUSDT:2h": {
-      "sentAt": "2026-12-10T16:52:56.148Z",
-      "symbol": "XAUTUSDT",
-      "timeframe": "2h",
-      "direction": "bearish",
-      "score": 14,
-      "entry": 3755.045220068114,
-      "stop": 3850.4694
-    }
-  }
+  "lastUpdated": "2026-12-11T05:02:35.734Z",
+  "signals": {}
 }
