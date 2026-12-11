@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-11T21:12:38.867Z",
+  "lastUpdated": "2026-12-11T21:22:36.412Z",
   "signals": {
-    "CROUSDT:1h": {
-      "sentAt": "2026-12-11T09:12:43.539Z",
-      "symbol": "CROUSDT",
-      "timeframe": "1h",
-      "direction": "bearish",
-      "score": 14,
-      "entry": 0.03413826126483403,
-      "stop": 0.0351594
-    },
     "XAUTUSDT:15m": {
       "sentAt": "2026-12-11T09:22:37.263Z",
       "symbol": "XAUTUSDT",
