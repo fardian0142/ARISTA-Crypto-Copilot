@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T13:42:51.028Z",
+  "lastUpdated": "2026-12-11T13:52:47.242Z",
   "signals": {
     "CROUSDT:1h": {
       "sentAt": "2026-12-11T09:12:43.539Z",
@@ -108,6 +108,15 @@
       "score": 14,
       "entry": 0.022907343448384188,
       "stop": 0.022069599999999998
+    },
+    "MOODENGUSDT:1h": {
+      "sentAt": "2026-12-11T13:52:45.740Z",
+      "symbol": "MOODENGUSDT",
+      "timeframe": "1h",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 0.025379633969280696,
+      "stop": 0.0263262
     }
   }
 }
