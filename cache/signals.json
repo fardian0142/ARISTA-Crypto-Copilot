@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T16:52:46.980Z",
+  "lastUpdated": "2026-12-11T17:02:49.644Z",
   "signals": {
     "CROUSDT:1h": {
       "sentAt": "2026-12-11T09:12:43.539Z",
@@ -126,6 +126,15 @@
       "score": 14,
       "entry": 5.558,
       "stop": 5.7783
+    },
+    "OLUSDT:15m": {
+      "sentAt": "2026-12-11T17:02:48.140Z",
+      "symbol": "OLUSDT",
+      "timeframe": "15m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.0016815,
+      "stop": 0.0015821011506563117
     }
   }
 }
