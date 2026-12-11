@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T12:42:44.387Z",
+  "lastUpdated": "2026-12-11T12:52:37.719Z",
   "signals": {
     "CROUSDT:1h": {
       "sentAt": "2026-12-11T09:12:43.539Z",
@@ -90,6 +90,15 @@
       "score": 14,
       "entry": 634.8148258405243,
       "stop": 621.1436
+    },
+    "TRUTHUSDT:30m": {
+      "sentAt": "2026-12-11T12:52:36.216Z",
+      "symbol": "TRUTHUSDT",
+      "timeframe": "30m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.0129885,
+      "stop": 0.01253518
     }
   }
 }
