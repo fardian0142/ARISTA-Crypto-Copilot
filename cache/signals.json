@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T11:12:46.666Z",
+  "lastUpdated": "2026-12-11T11:22:36.998Z",
   "signals": {
     "CROUSDT:1h": {
       "sentAt": "2026-12-11T09:12:43.539Z",
@@ -63,6 +63,15 @@
       "score": 14,
       "entry": 0.1203,
       "stop": 0.11476567657760185
+    },
+    "WLFIUSDT:1h": {
+      "sentAt": "2026-12-11T11:22:35.493Z",
+      "symbol": "WLFIUSDT",
+      "timeframe": "1h",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.0065345,
+      "stop": 0.006202073673060748
     }
   }
 }
