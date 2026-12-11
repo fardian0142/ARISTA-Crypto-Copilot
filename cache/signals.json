@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-11T21:32:47.658Z",
+  "lastUpdated": "2026-12-11T21:42:47.950Z",
   "signals": {
-    "DRAMBUSDT:15m": {
-      "sentAt": "2026-12-11T09:42:35.245Z",
-      "symbol": "DRAMBUSDT",
-      "timeframe": "15m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 38.901566481639605,
-      "stop": 38.10187722971818
-    },
     "XLMUSDT:30m": {
       "sentAt": "2026-12-11T10:02:46.356Z",
       "symbol": "XLMUSDT",
