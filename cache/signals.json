@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T09:22:42.535Z",
+  "lastUpdated": "2026-12-11T09:32:43.436Z",
   "signals": {
     "CROUSDT:1h": {
       "sentAt": "2026-12-11T09:12:43.539Z",
@@ -36,6 +36,15 @@
       "score": 14,
       "entry": 3724.9300000000003,
       "stop": 3636.7309999999998
+    },
+    "WAXPUSDT:30m": {
+      "sentAt": "2026-12-11T09:32:41.934Z",
+      "symbol": "WAXPUSDT",
+      "timeframe": "30m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.00304,
+      "stop": 0.0029498
     }
   }
 }
