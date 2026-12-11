@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T13:12:49.631Z",
+  "lastUpdated": "2026-12-11T13:22:48.951Z",
   "signals": {
     "CROUSDT:1h": {
       "sentAt": "2026-12-11T09:12:43.539Z",
@@ -99,6 +99,15 @@
       "score": 14,
       "entry": 0.0129885,
       "stop": 0.01253518
+    },
+    "XPLUSDT:15m": {
+      "sentAt": "2026-12-11T13:22:47.449Z",
+      "symbol": "XPLUSDT",
+      "timeframe": "15m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.022907343448384188,
+      "stop": 0.022069599999999998
     }
   }
 }
