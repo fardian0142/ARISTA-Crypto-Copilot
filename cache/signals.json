@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T09:12:45.043Z",
+  "lastUpdated": "2026-12-11T09:22:42.535Z",
   "signals": {
     "CROUSDT:1h": {
       "sentAt": "2026-12-11T09:12:43.539Z",
@@ -9,6 +9,33 @@
       "score": 14,
       "entry": 0.03413826126483403,
       "stop": 0.0351594
+    },
+    "XAUTUSDT:15m": {
+      "sentAt": "2026-12-11T09:22:37.263Z",
+      "symbol": "XAUTUSDT",
+      "timeframe": "15m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 3705.16,
+      "stop": 3617.0134
+    },
+    "PAXGUSDT:15m": {
+      "sentAt": "2026-12-11T09:22:39.099Z",
+      "symbol": "PAXGUSDT",
+      "timeframe": "15m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 3697.75456,
+      "stop": 3614.0048
+    },
+    "XAUUSDT:15m": {
+      "sentAt": "2026-12-11T09:22:41.034Z",
+      "symbol": "XAUUSDT",
+      "timeframe": "15m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 3724.9300000000003,
+      "stop": 3636.7309999999998
     }
   }
 }
