@@ -1,14 +1,4 @@
 {
-  "lastUpdated": "2026-12-12T05:22:37.148Z",
-  "signals": {
-    "CKBUSDT:15m": {
-      "sentAt": "2026-12-11T17:22:52.226Z",
-      "symbol": "CKBUSDT",
-      "timeframe": "15m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.0013119942597607202,
-      "stop": 0.00126812
-    }
-  }
+  "lastUpdated": "2026-12-12T05:32:37.453Z",
+  "signals": {}
 }
