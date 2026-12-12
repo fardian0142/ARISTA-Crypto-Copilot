@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-11T23:52:32.812Z",
+  "lastUpdated": "2026-12-12T00:02:35.769Z",
   "signals": {
-    "QQQBUSDT:15m": {
-      "sentAt": "2026-12-11T11:52:45.127Z",
-      "symbol": "QQQBUSDT",
-      "timeframe": "15m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 634.8148258405243,
-      "stop": 621.1436
-    },
     "TRUTHUSDT:30m": {
       "sentAt": "2026-12-11T12:52:36.216Z",
       "symbol": "TRUTHUSDT",
