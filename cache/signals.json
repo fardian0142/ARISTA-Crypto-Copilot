@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-12T02:12:38.856Z",
+  "lastUpdated": "2026-12-12T02:22:39.896Z",
   "signals": {
-    "AVAXUSDT:1h": {
-      "sentAt": "2026-12-11T14:12:40.688Z",
-      "symbol": "AVAXUSDT",
-      "timeframe": "1h",
-      "direction": "bearish",
-      "score": 14,
-      "entry": 5.558,
-      "stop": 5.7783
-    },
     "OLUSDT:15m": {
       "sentAt": "2026-12-11T17:02:48.140Z",
       "symbol": "OLUSDT",
