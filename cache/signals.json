@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-13T09:42:09.786Z",
+  "lastUpdated": "2026-12-13T09:52:08.747Z",
   "signals": {
-    "ANTBUSDT:15m": {
-      "sentAt": "2026-12-12T21:52:06.220Z",
-      "symbol": "ANTBUSDT",
-      "timeframe": "15m",
-      "direction": "bearish",
-      "score": 14,
-      "entry": 120.64,
-      "stop": 123.11556101868042
-    },
     "ATHUSDT:1h": {
       "sentAt": "2026-12-13T06:21:59.453Z",
       "symbol": "ATHUSDT",
