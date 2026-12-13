@@ -1,14 +1,4 @@
 {
-  "lastUpdated": "2026-12-13T18:12:08.403Z",
-  "signals": {
-    "ATHUSDT:1h": {
-      "sentAt": "2026-12-13T06:21:59.453Z",
-      "symbol": "ATHUSDT",
-      "timeframe": "1h",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.0026810000000000002,
-      "stop": 0.0026089869642874856
-    }
-  }
+  "lastUpdated": "2026-12-13T18:22:02.776Z",
+  "signals": {}
 }
