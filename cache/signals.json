@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T06:12:10.725Z",
+  "lastUpdated": "2026-12-13T06:22:00.955Z",
   "signals": {
     "WBTCUSDT:30m": {
       "sentAt": "2026-12-12T20:52:13.456Z",
@@ -18,6 +18,15 @@
       "score": 14,
       "entry": 120.64,
       "stop": 123.11556101868042
+    },
+    "ATHUSDT:1h": {
+      "sentAt": "2026-12-13T06:21:59.453Z",
+      "symbol": "ATHUSDT",
+      "timeframe": "1h",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.0026810000000000002,
+      "stop": 0.0026089869642874856
     }
   }
 }
