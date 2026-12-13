@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-13T02:42:02.291Z",
+  "lastUpdated": "2026-12-13T02:52:05.865Z",
   "signals": {
-    "GOOGLBUSDT:30m": {
-      "sentAt": "2026-12-12T14:42:31.672Z",
-      "symbol": "GOOGLBUSDT",
-      "timeframe": "30m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 271.69906237168516,
-      "stop": 265.9916
-    },
     "WBTCUSDT:30m": {
       "sentAt": "2026-12-12T20:52:13.456Z",
       "symbol": "WBTCUSDT",
