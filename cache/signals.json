@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-13T08:52:09.758Z",
+  "lastUpdated": "2026-12-13T09:02:07.700Z",
   "signals": {
-    "WBTCUSDT:30m": {
-      "sentAt": "2026-12-12T20:52:13.456Z",
-      "symbol": "WBTCUSDT",
-      "timeframe": "30m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 47871.62976958455,
-      "stop": 46731.251
-    },
     "ANTBUSDT:15m": {
       "sentAt": "2026-12-12T21:52:06.220Z",
       "symbol": "ANTBUSDT",
