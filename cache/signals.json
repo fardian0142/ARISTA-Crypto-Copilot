@@ -1,4 +1,14 @@
 {
-  "lastUpdated": "2026-12-14T04:32:14.357Z",
-  "signals": {}
+  "lastUpdated": "2026-12-14T04:42:21.180Z",
+  "signals": {
+    "GRASSUSDT:30m": {
+      "sentAt": "2026-12-14T04:42:19.676Z",
+      "symbol": "GRASSUSDT",
+      "timeframe": "30m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.3147,
+      "stop": 0.305368
+    }
+  }
 }
