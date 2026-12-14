@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T09:22:16.885Z",
+  "lastUpdated": "2026-12-14T09:32:23.978Z",
   "signals": {
     "GRASSUSDT:30m": {
       "sentAt": "2026-12-14T04:42:19.676Z",
@@ -9,6 +9,24 @@
       "score": 14,
       "entry": 0.3147,
       "stop": 0.305368
+    },
+    "ETHUSDT:30m": {
+      "sentAt": "2026-12-14T09:32:20.749Z",
+      "symbol": "ETHUSDT",
+      "timeframe": "30m",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 1474.775,
+      "stop": 1505.5704361016624
+    },
+    "WBETHUSDT:30m": {
+      "sentAt": "2026-12-14T09:32:22.476Z",
+      "symbol": "WBETHUSDT",
+      "timeframe": "30m",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 1640.065,
+      "stop": 1677.441
     }
   }
 }
