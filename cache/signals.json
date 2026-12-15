@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T19:42:53.963Z",
+  "lastUpdated": "2026-12-15T19:52:49.204Z",
   "signals": {
     "MUBARAKUSDT:15m": {
       "sentAt": "2026-12-15T09:12:49.492Z",
@@ -36,6 +36,15 @@
       "score": 14,
       "entry": 0.02564394572294042,
       "stop": 0.024459707710592107
+    },
+    "ONDOUSDT:1h": {
+      "sentAt": "2026-12-15T19:52:47.702Z",
+      "symbol": "ONDOUSDT",
+      "timeframe": "1h",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.2046864,
+      "stop": 0.19449339235222793
     }
   }
 }
