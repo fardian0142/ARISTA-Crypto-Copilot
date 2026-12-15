@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-15T11:32:35.364Z",
+  "lastUpdated": "2026-12-15T11:52:46.678Z",
   "signals": {
-    "NBISBUSDT:30m": {
-      "sentAt": "2026-12-14T23:52:37.947Z",
-      "symbol": "NBISBUSDT",
-      "timeframe": "30m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 85.88007859295367,
-      "stop": 81.2667386648097
-    },
     "ZORAUSDT:15m": {
       "sentAt": "2026-12-15T05:02:39.206Z",
       "symbol": "ZORAUSDT",
