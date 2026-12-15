@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T12:32:44.797Z",
+  "lastUpdated": "2026-12-15T12:42:59.589Z",
   "signals": {
     "ZORAUSDT:15m": {
       "sentAt": "2026-12-15T05:02:39.206Z",
@@ -18,6 +18,24 @@
       "score": 14,
       "entry": 0.02545,
       "stop": 0.02417431309986179
+    },
+    "TAOUSDT:30m": {
+      "sentAt": "2026-12-15T12:42:56.386Z",
+      "symbol": "TAOUSDT",
+      "timeframe": "30m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 146.9,
+      "stop": 141.8801857288677
+    },
+    "HBARUSDT:30m": {
+      "sentAt": "2026-12-15T12:42:58.087Z",
+      "symbol": "HBARUSDT",
+      "timeframe": "30m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.046195,
+      "stop": 0.04494367698287376
     }
   }
 }
