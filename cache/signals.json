@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T18:32:42.901Z",
+  "lastUpdated": "2026-12-15T18:42:49.280Z",
   "signals": {
     "MUBARAKUSDT:15m": {
       "sentAt": "2026-12-15T09:12:49.492Z",
@@ -27,6 +27,15 @@
       "score": 14,
       "entry": 0.046195,
       "stop": 0.04494367698287376
+    },
+    "AXLUSDT:30m": {
+      "sentAt": "2026-12-15T18:42:47.777Z",
+      "symbol": "AXLUSDT",
+      "timeframe": "30m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.02564394572294042,
+      "stop": 0.024459707710592107
     }
   }
 }
