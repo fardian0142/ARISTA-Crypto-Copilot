@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-15T16:52:39.798Z",
+  "lastUpdated": "2026-12-15T17:02:53.232Z",
   "signals": {
-    "ZORAUSDT:15m": {
-      "sentAt": "2026-12-15T05:02:39.206Z",
-      "symbol": "ZORAUSDT",
-      "timeframe": "15m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.003358,
-      "stop": 0.00327614
-    },
     "MUBARAKUSDT:15m": {
       "sentAt": "2026-12-15T09:12:49.492Z",
       "symbol": "MUBARAKUSDT",
