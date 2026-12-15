@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-15T06:22:30.640Z",
+  "lastUpdated": "2026-12-15T06:32:38.750Z",
   "signals": {
-    "MUBUSDT:30m": {
-      "sentAt": "2026-12-14T18:32:29.404Z",
-      "symbol": "MUBUSDT",
-      "timeframe": "30m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 775.2045292681171,
-      "stop": 749.7489999999999
-    },
     "NBISBUSDT:30m": {
       "sentAt": "2026-12-14T23:52:37.947Z",
       "symbol": "NBISBUSDT",
