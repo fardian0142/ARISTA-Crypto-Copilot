@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T12:32:51.543Z",
+  "lastUpdated": "2026-12-16T12:42:34.052Z",
   "signals": {
     "COAIUSDT:30m": {
       "sentAt": "2026-12-16T03:42:43.287Z",
@@ -18,6 +18,15 @@
       "score": 14,
       "entry": 421.2,
       "stop": 403.1237712012293
+    },
+    "AKEUSDT:15m": {
+      "sentAt": "2026-12-16T12:42:32.550Z",
+      "symbol": "AKEUSDT",
+      "timeframe": "15m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.0004625,
+      "stop": 0.000451192
     }
   }
 }
