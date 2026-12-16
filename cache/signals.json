@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T14:52:40.937Z",
+  "lastUpdated": "2026-12-16T15:02:50.359Z",
   "signals": {
     "COAIUSDT:30m": {
       "sentAt": "2026-12-16T03:42:43.287Z",
@@ -27,6 +27,15 @@
       "score": 14,
       "entry": 0.0004625,
       "stop": 0.000451192
+    },
+    "TOWNSUSDT:15m": {
+      "sentAt": "2026-12-16T15:02:48.856Z",
+      "symbol": "TOWNSUSDT",
+      "timeframe": "15m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.000643,
+      "stop": 0.0006260300846214823
     }
   }
 }
