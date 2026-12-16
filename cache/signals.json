@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T05:02:39.565Z",
+  "lastUpdated": "2026-12-16T05:12:46.895Z",
   "signals": {
     "AXLUSDT:30m": {
       "sentAt": "2026-12-15T18:42:47.777Z",
@@ -27,6 +27,15 @@
       "score": 14,
       "entry": 0.1659,
       "stop": 0.16209199999999999
+    },
+    "AMDBUSDT:2h": {
+      "sentAt": "2026-12-16T05:12:45.392Z",
+      "symbol": "AMDBUSDT",
+      "timeframe": "2h",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 421.2,
+      "stop": 403.1237712012293
     }
   }
 }
