@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-16T06:42:39.216Z",
+  "lastUpdated": "2026-12-16T06:52:52.950Z",
   "signals": {
-    "AXLUSDT:30m": {
-      "sentAt": "2026-12-15T18:42:47.777Z",
-      "symbol": "AXLUSDT",
-      "timeframe": "30m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.02564394572294042,
-      "stop": 0.024459707710592107
-    },
     "ONDOUSDT:1h": {
       "sentAt": "2026-12-15T19:52:47.702Z",
       "symbol": "ONDOUSDT",
