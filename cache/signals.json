@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-16T07:52:46.862Z",
+  "lastUpdated": "2026-12-16T08:02:39.582Z",
   "signals": {
-    "ONDOUSDT:1h": {
-      "sentAt": "2026-12-15T19:52:47.702Z",
-      "symbol": "ONDOUSDT",
-      "timeframe": "1h",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.2046864,
-      "stop": 0.19449339235222793
-    },
     "COAIUSDT:30m": {
       "sentAt": "2026-12-16T03:42:43.287Z",
       "symbol": "COAIUSDT",
