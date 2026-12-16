@@ -1,24 +1,6 @@
 {
-  "lastUpdated": "2026-12-16T00:42:42.076Z",
+  "lastUpdated": "2026-12-16T00:52:46.668Z",
   "signals": {
-    "TAOUSDT:30m": {
-      "sentAt": "2026-12-15T12:42:56.386Z",
-      "symbol": "TAOUSDT",
-      "timeframe": "30m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 146.9,
-      "stop": 141.8801857288677
-    },
-    "HBARUSDT:30m": {
-      "sentAt": "2026-12-15T12:42:58.087Z",
-      "symbol": "HBARUSDT",
-      "timeframe": "30m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.046195,
-      "stop": 0.04494367698287376
-    },
     "AXLUSDT:30m": {
       "sentAt": "2026-12-15T18:42:47.777Z",
       "symbol": "AXLUSDT",
