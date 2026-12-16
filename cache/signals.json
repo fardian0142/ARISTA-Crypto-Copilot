@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-16T17:02:49.672Z",
+  "lastUpdated": "2026-12-16T17:12:48.221Z",
   "signals": {
-    "AMDBUSDT:2h": {
-      "sentAt": "2026-12-16T05:12:45.392Z",
-      "symbol": "AMDBUSDT",
-      "timeframe": "2h",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 421.2,
-      "stop": 403.1237712012293
-    },
     "AKEUSDT:15m": {
       "sentAt": "2026-12-16T12:42:32.550Z",
       "symbol": "AKEUSDT",
