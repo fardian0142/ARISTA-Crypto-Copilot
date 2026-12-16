@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T03:32:52.939Z",
+  "lastUpdated": "2026-12-16T03:42:44.788Z",
   "signals": {
     "AXLUSDT:30m": {
       "sentAt": "2026-12-15T18:42:47.777Z",
@@ -18,6 +18,15 @@
       "score": 14,
       "entry": 0.2046864,
       "stop": 0.19449339235222793
+    },
+    "COAIUSDT:30m": {
+      "sentAt": "2026-12-16T03:42:43.287Z",
+      "symbol": "COAIUSDT",
+      "timeframe": "30m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.1659,
+      "stop": 0.16209199999999999
     }
   }
 }
