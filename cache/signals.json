@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-16T15:42:37.486Z",
+  "lastUpdated": "2026-12-16T15:52:57.918Z",
   "signals": {
-    "COAIUSDT:30m": {
-      "sentAt": "2026-12-16T03:42:43.287Z",
-      "symbol": "COAIUSDT",
-      "timeframe": "30m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.1659,
-      "stop": 0.16209199999999999
-    },
     "AMDBUSDT:2h": {
       "sentAt": "2026-12-16T05:12:45.392Z",
       "symbol": "AMDBUSDT",
