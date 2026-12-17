@@ -1,14 +1,4 @@
 {
-  "lastUpdated": "2026-12-17T20:42:42.983Z",
-  "signals": {
-    "MARSCOINUSDT:1h": {
-      "sentAt": "2026-12-17T08:52:43.489Z",
-      "symbol": "MARSCOINUSDT",
-      "timeframe": "1h",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.03443995834041911,
-      "stop": 0.03246592853498744
-    }
-  }
+  "lastUpdated": "2026-12-17T20:52:47.168Z",
+  "signals": {}
 }
