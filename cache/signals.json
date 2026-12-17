@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T23:22:41.743Z",
+  "lastUpdated": "2026-12-17T23:32:46.007Z",
   "signals": {
     "RECALLUSDT:30m": {
       "sentAt": "2026-12-17T21:02:53.316Z",
@@ -9,6 +9,15 @@
       "score": 14,
       "entry": 0.01486134,
       "stop": 0.014366799999999999
+    },
+    "VIRTUALUSDT:15m": {
+      "sentAt": "2026-12-17T23:32:44.504Z",
+      "symbol": "VIRTUALUSDT",
+      "timeframe": "15m",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 0.2724611192131867,
+      "stop": 0.2805
     }
   }
 }
