@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-17T00:32:32.924Z",
+  "lastUpdated": "2026-12-17T00:42:37.283Z",
   "signals": {
-    "AKEUSDT:15m": {
-      "sentAt": "2026-12-16T12:42:32.550Z",
-      "symbol": "AKEUSDT",
-      "timeframe": "15m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.0004625,
-      "stop": 0.000451192
-    },
     "TOWNSUSDT:15m": {
       "sentAt": "2026-12-16T15:02:48.856Z",
       "symbol": "TOWNSUSDT",
