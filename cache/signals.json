@@ -1,4 +1,14 @@
 {
-  "lastUpdated": "2026-12-17T07:12:29.040Z",
-  "signals": {}
+  "lastUpdated": "2026-12-17T07:22:30.317Z",
+  "signals": {
+    "OPGUSDT:15m": {
+      "sentAt": "2026-12-17T07:22:28.814Z",
+      "symbol": "OPGUSDT",
+      "timeframe": "15m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.1402,
+      "stop": 0.136906
+    }
+  }
 }
