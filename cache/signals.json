@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T08:42:28.109Z",
+  "lastUpdated": "2026-12-17T08:52:44.993Z",
   "signals": {
     "OPGUSDT:15m": {
       "sentAt": "2026-12-17T07:22:28.814Z",
@@ -9,6 +9,15 @@
       "score": 14,
       "entry": 0.1402,
       "stop": 0.136906
+    },
+    "MARSCOINUSDT:1h": {
+      "sentAt": "2026-12-17T08:52:43.489Z",
+      "symbol": "MARSCOINUSDT",
+      "timeframe": "1h",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.03443995834041911,
+      "stop": 0.03246592853498744
     }
   }
 }
