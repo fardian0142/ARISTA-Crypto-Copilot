@@ -1,4 +1,14 @@
 {
-  "lastUpdated": "2026-12-17T20:52:47.168Z",
-  "signals": {}
+  "lastUpdated": "2026-12-17T21:02:54.818Z",
+  "signals": {
+    "RECALLUSDT:30m": {
+      "sentAt": "2026-12-17T21:02:53.316Z",
+      "symbol": "RECALLUSDT",
+      "timeframe": "30m",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.01486134,
+      "stop": 0.014366799999999999
+    }
+  }
 }
