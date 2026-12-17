@@ -1,14 +1,4 @@
 {
-  "lastUpdated": "2026-12-17T03:02:42.351Z",
-  "signals": {
-    "TOWNSUSDT:15m": {
-      "sentAt": "2026-12-16T15:02:48.856Z",
-      "symbol": "TOWNSUSDT",
-      "timeframe": "15m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.000643,
-      "stop": 0.0006260300846214823
-    }
-  }
+  "lastUpdated": "2026-12-17T03:12:29.343Z",
+  "signals": {}
 }
