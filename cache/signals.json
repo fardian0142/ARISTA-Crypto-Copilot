@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-18T14:32:40.624Z",
+  "lastUpdated": "2026-12-18T14:42:48.162Z",
   "signals": {
-    "ZECUSDT:15m": {
-      "sentAt": "2026-12-18T02:32:51.209Z",
-      "symbol": "ZECUSDT",
-      "timeframe": "15m",
-      "direction": "bearish",
-      "score": 14,
-      "entry": 653.2,
-      "stop": 671.058
-    },
     "WLDUSDT:15m": {
       "sentAt": "2026-12-18T11:52:39.316Z",
       "symbol": "WLDUSDT",
