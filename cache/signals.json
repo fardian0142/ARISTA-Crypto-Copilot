@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T19:52:40.206Z",
+  "lastUpdated": "2026-12-18T20:02:37.868Z",
   "signals": {
     "WLDUSDT:15m": {
       "sentAt": "2026-12-18T11:52:39.316Z",
@@ -36,6 +36,15 @@
       "score": 14,
       "entry": 0.06432524033374844,
       "stop": 0.062622
+    },
+    "ATOMUSDT:2h": {
+      "sentAt": "2026-12-18T20:02:36.366Z",
+      "symbol": "ATOMUSDT",
+      "timeframe": "2h",
+      "direction": "bullish",
+      "score": 14,
+      "entry": 0.948741041237442,
+      "stop": 0.9096175022074411
     }
   }
 }
