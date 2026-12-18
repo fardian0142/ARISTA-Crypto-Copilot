@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-18T09:02:41.329Z",
+  "lastUpdated": "2026-12-18T09:12:41.624Z",
   "signals": {
-    "RECALLUSDT:30m": {
-      "sentAt": "2026-12-17T21:02:53.316Z",
-      "symbol": "RECALLUSDT",
-      "timeframe": "30m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.01486134,
-      "stop": 0.014366799999999999
-    },
     "VIRTUALUSDT:15m": {
       "sentAt": "2026-12-17T23:32:44.504Z",
       "symbol": "VIRTUALUSDT",
