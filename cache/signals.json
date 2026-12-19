@@ -1,4 +1,14 @@
 {
-  "lastUpdated": "2026-12-19T12:12:34.650Z",
-  "signals": {}
+  "lastUpdated": "2026-12-19T12:22:35.652Z",
+  "signals": {
+    "BCHUSDT:15m": {
+      "sentAt": "2026-12-19T12:22:34.150Z",
+      "symbol": "BCHUSDT",
+      "timeframe": "15m",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 185.32865391415467,
+      "stop": 189.72
+    }
+  }
 }
