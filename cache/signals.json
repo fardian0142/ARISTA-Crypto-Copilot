@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T17:32:24.944Z",
+  "lastUpdated": "2026-12-19T17:42:31.926Z",
   "signals": {
     "BCHUSDT:15m": {
       "sentAt": "2026-12-19T12:22:34.150Z",
@@ -27,6 +27,15 @@
       "score": 14,
       "entry": 804.9018189747858,
       "stop": 833.9363595582447
+    },
+    "MEWUSDT:15m": {
+      "sentAt": "2026-12-19T17:42:30.425Z",
+      "symbol": "MEWUSDT",
+      "timeframe": "15m",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 0.00026919440328288115,
+      "stop": 0.000276012
     }
   }
 }
