@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-19T02:52:30.636Z",
+  "lastUpdated": "2026-12-19T03:02:37.362Z",
   "signals": {
-    "NOTUSDT:15m": {
-      "sentAt": "2026-12-18T14:52:41.303Z",
-      "symbol": "NOTUSDT",
-      "timeframe": "15m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.000282,
-      "stop": 0.00027447720005680936
-    },
     "ACUUSDT:15m": {
       "sentAt": "2026-12-18T15:52:44.056Z",
       "symbol": "ACUUSDT",
