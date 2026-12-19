@@ -1,14 +1,4 @@
 {
-  "lastUpdated": "2026-12-19T08:02:35.367Z",
-  "signals": {
-    "ATOMUSDT:2h": {
-      "sentAt": "2026-12-18T20:02:36.366Z",
-      "symbol": "ATOMUSDT",
-      "timeframe": "2h",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.948741041237442,
-      "stop": 0.9096175022074411
-    }
-  }
+  "lastUpdated": "2026-12-19T08:12:30.357Z",
+  "signals": {}
 }
