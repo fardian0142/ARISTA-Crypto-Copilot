@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:52:21.427Z",
+  "lastUpdated": "2026-12-19T15:02:40.432Z",
   "signals": {
     "BCHUSDT:15m": {
       "sentAt": "2026-12-19T12:22:34.150Z",
@@ -9,6 +9,15 @@
       "score": 14,
       "entry": 185.32865391415467,
       "stop": 189.72
+    },
+    "ADAUSDT:30m": {
+      "sentAt": "2026-12-19T15:02:38.929Z",
+      "symbol": "ADAUSDT",
+      "timeframe": "30m",
+      "direction": "bearish",
+      "score": 14,
+      "entry": 0.1346,
+      "stop": 0.13770000000000002
     }
   }
 }
