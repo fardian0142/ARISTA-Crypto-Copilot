@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-19T03:52:45.483Z",
+  "lastUpdated": "2026-12-19T04:02:37.038Z",
   "signals": {
-    "OPUSDT:15m": {
-      "sentAt": "2026-12-18T16:02:34.593Z",
-      "symbol": "OPUSDT",
-      "timeframe": "15m",
-      "direction": "bullish",
-      "score": 14,
-      "entry": 0.06432524033374844,
-      "stop": 0.062622
-    },
     "ATOMUSDT:2h": {
       "sentAt": "2026-12-18T20:02:36.366Z",
       "symbol": "ATOMUSDT",
