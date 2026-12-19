@@ -1,15 +1,6 @@
 {
-  "lastUpdated": "2026-12-18T23:52:37.289Z",
+  "lastUpdated": "2026-12-19T00:02:33.910Z",
   "signals": {
-    "WLDUSDT:15m": {
-      "sentAt": "2026-12-18T11:52:39.316Z",
-      "symbol": "WLDUSDT",
-      "timeframe": "15m",
-      "direction": "bearish",
-      "score": 14,
-      "entry": 0.22187072250802187,
-      "stop": 0.22868400000000003
-    },
     "NOTUSDT:15m": {
       "sentAt": "2026-12-18T14:52:41.303Z",
       "symbol": "NOTUSDT",
